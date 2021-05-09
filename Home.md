@@ -6,8 +6,7 @@ Welcome to the Team_MiniProject_5 wiki!
 
 #### 1. 서비스
 - [서비스 상세](https://github.com/yeji12/Team_MiniProject_5/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
-- [서비스 관련 함수 설명]
-(https://github.com/yeji12/Team_MiniProject_5/wiki/%ED%95%A8%EC%88%98%EC%84%A4%EB%AA%85-%EB%B0%8F-%EA%B2%B0%EA%B3%BC)   
+- [서비스 관련 함수 설명](https://github.com/yeji12/Team_MiniProject_5/wiki/%ED%95%A8%EC%88%98%EC%84%A4%EB%AA%85-%EB%B0%8F-%EA%B2%B0%EA%B3%BC)   
 
 #### 2. 협업
 - [개발일지](https://github.com/yeji12/Team_MiniProject_5/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
