@@ -1,5 +1,9 @@
 Welcome to the Team_MiniProject_5 wiki!
 
+이 세상에 옷은, 쇼핑몰은 왜 이렇게 많은 걸까?    
+그중에 내가 원하는 제품은 어디 있을까?   
+## 고민 많은 당신을 도와드립니다!   
+
 ### 목차
 
 #### 0. [Home](https://github.com/yeji12/Team_MiniProject_5/wiki)
