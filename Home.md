@@ -18,6 +18,6 @@ Welcome to the Team_MiniProject_5 wiki!
 
 
 #### 3. 회고
-- [회고]()
+- [회고](https://github.com/yeji12/Team_MiniProject_5/wiki/%ED%9A%8C%EA%B3%A0)
 
 
